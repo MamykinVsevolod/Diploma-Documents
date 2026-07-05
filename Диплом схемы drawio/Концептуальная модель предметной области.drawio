@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 YaBrowser/25.8.0.0 Safari/537.36" version="29.2.7">
+  <diagram name="Страница-1" id="XK1pAVfCs4iWkUgopBTi">
+    <mxGraphModel grid="0" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="yO7t6blPNP633IU8WfCF-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="136" width="210" x="74" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-6" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="74" y="156.75" as="sourcePoint" />
+            <mxPoint x="284" y="156.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Упражнение" vertex="1">
+          <mxGeometry height="30" width="60" x="149.5" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="Название&lt;div&gt;Заметка&lt;/div&gt;&lt;div&gt;Статус завершения&lt;/div&gt;&lt;div&gt;Время создания записи&lt;/div&gt;&lt;div&gt;Время последнего обновления&amp;nbsp;&lt;/div&gt;&lt;div&gt;Статус синхронизации с облаком&lt;/div&gt;" vertex="1">
+          <mxGeometry height="145" width="207" x="74" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="149" width="210" x="353" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-27" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="353" y="156.75" as="sourcePoint" />
+            <mxPoint x="563" y="156.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Тренировка" vertex="1">
+          <mxGeometry height="30" width="60" x="428.5" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="Название&lt;div&gt;Дата и время выполнения&lt;/div&gt;&lt;div&gt;Дата и время напоминания&lt;/div&gt;&lt;div&gt;Статус завершения&lt;/div&gt;&lt;div&gt;Время создания записи&lt;/div&gt;&lt;div&gt;Время последнего обновления&amp;nbsp;&lt;/div&gt;&lt;div&gt;Статус синхронизации с облаком&lt;/div&gt;" vertex="1">
+          <mxGeometry height="145" width="207" x="353" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="148" width="210" x="630" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-31" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="630" y="156.75" as="sourcePoint" />
+            <mxPoint x="840" y="156.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Пользователь" vertex="1">
+          <mxGeometry height="30" width="60" x="705.5" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="Имя&lt;div&gt;Адрес электронной почты&lt;/div&gt;&lt;div&gt;Дата рождения&lt;/div&gt;&lt;div&gt;Пол&lt;/div&gt;&lt;div&gt;Время создания профиля&lt;/div&gt;&lt;div&gt;Время последнего обновления&lt;/div&gt;&lt;div&gt;Статус синхронизации с облаком&lt;/div&gt;" vertex="1">
+          <mxGeometry height="145" width="207" x="630" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="121" width="210" x="907" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-35" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="907" y="156.75" as="sourcePoint" />
+            <mxPoint x="1117" y="156.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Запись о шагах" vertex="1">
+          <mxGeometry height="30" width="124" x="950" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="Дата записи&lt;div&gt;Количество шагов&lt;/div&gt;&lt;div&gt;Время создания записи&lt;/div&gt;&lt;div&gt;Время последнего обновления&lt;/div&gt;&lt;div&gt;Статус синхронизации с облаком&lt;/div&gt;" vertex="1">
+          <mxGeometry height="145" width="207" x="907" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-38" edge="1" parent="1" source="yO7t6blPNP633IU8WfCF-1" style="endArrow=none;html=1;rounded=0;entryX=-0.001;entryY=0.09;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1.001;exitY=0.338;exitDx=0;exitDy=0;exitPerimeter=0;" target="yO7t6blPNP633IU8WfCF-29" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="298" y="216" as="sourcePoint" />
+            <mxPoint x="348" y="166" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=18;" value="&lt;p&gt;&lt;font face=&quot;Times New Roman&quot;&gt;1&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="30" width="17" x="339" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=18;" value="*" vertex="1">
+          <mxGeometry height="30" width="17" x="281" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-41" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;exitX=1.001;exitY=0.338;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.089;entryDx=0;entryDy=0;entryPerimeter=0;" target="yO7t6blPNP633IU8WfCF-33" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="563" y="169" as="sourcePoint" />
+            <mxPoint x="629" y="169" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=18;" value="&lt;p&gt;&lt;font face=&quot;Times New Roman&quot;&gt;1&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="30" width="17" x="617" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=18;" value="*" vertex="1">
+          <mxGeometry height="30" width="17" x="560" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-44" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;exitX=1.001;exitY=0.338;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.089;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="840" y="168" as="sourcePoint" />
+            <mxPoint x="907" y="168" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=18;" value="&lt;p&gt;&lt;font face=&quot;Times New Roman&quot;&gt;1&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="30" width="17" x="837" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="yO7t6blPNP633IU8WfCF-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=18;" value="*" vertex="1">
+          <mxGeometry height="30" width="17" x="894" y="150" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

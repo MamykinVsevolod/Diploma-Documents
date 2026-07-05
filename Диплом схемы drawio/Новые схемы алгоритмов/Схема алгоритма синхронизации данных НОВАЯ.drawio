@@ -1,0 +1,151 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="LvODQl7TIQAH_3RZipLQ">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nmZcE969zr5WeaH4KY_--1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" target="nmZcE969zr5WeaH4KY_--4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1251" y="1050" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--3" edge="1" parent="1" source="nmZcE969zr5WeaH4KY_--4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;endSize=6;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" target="nmZcE969zr5WeaH4KY_--9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--4" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" value="Проверка аутентификации&lt;br&gt;пользователя" vertex="1">
+          <mxGeometry height="60" width="220" x="1141" y="1076" as="geometry" />
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--5" edge="1" parent="1" source="nmZcE969zr5WeaH4KY_--9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" target="nmZcE969zr5WeaH4KY_--13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1080" y="1201" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--6" connectable="0" parent="nmZcE969zr5WeaH4KY_--5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=GOST type B;fontStyle=2;fontSize=15;" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.6255" y="2" as="geometry">
+            <mxPoint x="12" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--7" edge="1" parent="1" source="nmZcE969zr5WeaH4KY_--9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" target="nmZcE969zr5WeaH4KY_--11">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1411" y="1201" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--8" connectable="0" parent="nmZcE969zr5WeaH4KY_--7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=GOST type B;fontStyle=2;fontSize=15;" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.6718" as="geometry">
+            <mxPoint x="-7" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--9" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" value="Пользователь&lt;br&gt;подтвердил личность?" vertex="1">
+          <mxGeometry height="80" width="220" x="1141" y="1161" as="geometry" />
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--10" edge="1" parent="1" source="nmZcE969zr5WeaH4KY_--11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1411" y="1961" />
+            </Array>
+            <mxPoint x="1251" y="1961" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--11" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" value="Возврат ошибки&lt;br&gt;&quot;Пользователь не&lt;br&gt;подтвердил личность&quot;" vertex="1">
+          <mxGeometry height="60" width="200" x="1311" y="1259" as="geometry" />
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--12" edge="1" parent="1" source="nmZcE969zr5WeaH4KY_--13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" target="nmZcE969zr5WeaH4KY_--15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--13" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" value="Получение идентификатора из&lt;br&gt;облачного хранилища" vertex="1">
+          <mxGeometry height="60" width="220" x="970" y="1259" as="geometry" />
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--14" edge="1" parent="1" source="nmZcE969zr5WeaH4KY_--15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" target="nmZcE969zr5WeaH4KY_--17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--15" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" value="Извлечение данных из&lt;br&gt;локальной базы данных" vertex="1">
+          <mxGeometry height="60" width="220" x="970" y="1359" as="geometry" />
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--16" edge="1" parent="1" source="nmZcE969zr5WeaH4KY_--17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" target="nmZcE969zr5WeaH4KY_--19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--17" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" value="Получение данных из&lt;br&gt;облачного хранилища" vertex="1">
+          <mxGeometry height="60" width="220" x="970" y="1459" as="geometry" />
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--18" edge="1" parent="1" source="nmZcE969zr5WeaH4KY_--19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" target="nmZcE969zr5WeaH4KY_--22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--19" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" value="Сравнение временных&lt;br&gt;меток последнего обновления&lt;br&gt;записи" vertex="1">
+          <mxGeometry height="70" width="220" x="970" y="1559" as="geometry" />
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--20" edge="1" parent="1" source="nmZcE969zr5WeaH4KY_--22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;endArrow=classic;endFill=1;" target="nmZcE969zr5WeaH4KY_--24">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="900" y="1701" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--30" connectable="0" parent="nmZcE969zr5WeaH4KY_--20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontFamily=GOST type B;fontStyle=2" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.5647" y="1" as="geometry">
+            <mxPoint x="14" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--21" edge="1" parent="1" source="nmZcE969zr5WeaH4KY_--22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" target="nmZcE969zr5WeaH4KY_--26">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1256" y="1701" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--31" connectable="0" parent="nmZcE969zr5WeaH4KY_--21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=GOST type B;fontStyle=2;fontSize=15;" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.2158" y="1" as="geometry">
+            <mxPoint x="-34" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--22" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" value="Локальная&lt;br&gt;запись новее?" vertex="1">
+          <mxGeometry height="80" width="220" x="970" y="1661" as="geometry" />
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--23" edge="1" parent="1" source="nmZcE969zr5WeaH4KY_--24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" target="nmZcE969zr5WeaH4KY_--28">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="900" y="1851" />
+              <mxPoint x="1080" y="1851" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--24" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" value="Загрузка записи из&lt;br&gt;локальной базы данных&lt;br&gt;в облачное хранилище" vertex="1">
+          <mxGeometry height="70" width="220" x="790" y="1748" as="geometry" />
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--25" edge="1" parent="1" source="nmZcE969zr5WeaH4KY_--26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1256" y="1851" />
+              <mxPoint x="1080" y="1851" />
+            </Array>
+            <mxPoint x="1080" y="1851" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--26" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" value="Загрузка записи&lt;br&gt;из облачного хранилища в&lt;br&gt;локальную базу данных" vertex="1">
+          <mxGeometry height="70" width="220" x="1146" y="1748" as="geometry" />
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--27" edge="1" parent="1" source="nmZcE969zr5WeaH4KY_--28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1080" y="1961" />
+              <mxPoint x="1251" y="1961" />
+            </Array>
+            <mxPoint x="1251" y="1981" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nmZcE969zr5WeaH4KY_--28" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;strokeWidth=2;fontFamily=GOST type B;fontStyle=2;fontSize=15;" value="Обновление&lt;br&gt;статуса синхронизации" vertex="1">
+          <mxGeometry height="60" width="220" x="970" y="1881" as="geometry" />
+        </mxCell>
+        <mxCell id="BKWGksk12JsY8OLiluTB-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" value="&lt;span style=&quot;font-family: &amp;quot;GOST type B&amp;quot;; font-size: 15px; font-style: italic;&quot;&gt;Синхронизация данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="129" x="1186.5" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="BKWGksk12JsY8OLiluTB-2" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" value="&lt;span style=&quot;font-family: &amp;quot;GOST type B&amp;quot;; font-size: 15px; font-style: italic;&quot;&gt;Возврат&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="129" x="1186.5" y="1982" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

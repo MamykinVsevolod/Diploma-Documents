@@ -1,0 +1,232 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="40WrctnmmT4Cm3A5i4Vb">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3edbAENbpWdWmRXDXI6y-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=2" value="" vertex="1">
+          <mxGeometry height="1140" width="1150" x="130" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Пользователь" vertex="1">
+          <mxGeometry height="80" width="40" x="-130" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="uc1" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Добавление тренировки" vertex="1">
+          <mxGeometry height="60" width="160" x="280" y="-16" as="geometry" />
+        </mxCell>
+        <mxCell id="uc2" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Удаление тренировки" vertex="1">
+          <mxGeometry height="60" width="160" x="280" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="uc3" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Редактирование&lt;br&gt;тренировки" vertex="1">
+          <mxGeometry height="60" width="160" x="280" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="uc4" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Просмотр тренировки" vertex="1">
+          <mxGeometry height="60" width="160" x="280" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="uc5" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Просмотр списка&lt;br&gt;тренировок" vertex="1">
+          <mxGeometry height="60" width="160" x="280" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="uc6" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Создание профиля" vertex="1">
+          <mxGeometry height="60" width="160" x="280" y="577" as="geometry" />
+        </mxCell>
+        <mxCell id="uc7" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Редактирование профиля" vertex="1">
+          <mxGeometry height="60" width="160" x="280" y="666" as="geometry" />
+        </mxCell>
+        <mxCell id="uc8" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Синхронизация данных с&lt;br&gt;облачным хранилищем" vertex="1">
+          <mxGeometry height="60" width="160" x="280" y="756" as="geometry" />
+        </mxCell>
+        <mxCell id="uc9" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Настройка названий&lt;br&gt;тренировок/упражнений" vertex="1">
+          <mxGeometry height="60" width="160" x="280" y="846" as="geometry" />
+        </mxCell>
+        <mxCell id="uc10" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Просмотр пройденных&lt;br&gt;шагов за день" vertex="1">
+          <mxGeometry height="60" width="160" x="280" y="936" as="geometry" />
+        </mxCell>
+        <mxCell id="uc11" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Просмотр активности за&lt;br&gt;разные периоды" vertex="1">
+          <mxGeometry height="60" width="160" x="280" y="1026" as="geometry" />
+        </mxCell>
+        <mxCell id="uc12" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Создание упражнений" vertex="1">
+          <mxGeometry height="60" width="160" x="480" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="uc13" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Редактирование&lt;br&gt;упражнений" vertex="1">
+          <mxGeometry height="60" width="160" x="680" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="uc14" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Удаление упражнений" vertex="1">
+          <mxGeometry height="60" width="160" x="880" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="uc15" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Настройка напоминания" vertex="1">
+          <mxGeometry height="60" width="160" x="1100" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="uc16" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Отметка о выполнении&lt;br&gt;тренировки" vertex="1">
+          <mxGeometry height="60" width="160" x="570" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="uc17" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Отметка о выполнении&lt;br&gt;упражнения" vertex="1">
+          <mxGeometry height="60" width="160" x="570" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="uc18" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Удаление названий&lt;br&gt;тренировок" vertex="1">
+          <mxGeometry height="60" width="160" x="580" y="766" as="geometry" />
+        </mxCell>
+        <mxCell id="uc19" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontFamily=GOST Type B;fontSize=14;fontStyle=2" value="Удаление названий&lt;br&gt;упражнений" vertex="1">
+          <mxGeometry height="60" width="160" x="580" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;exitX=0.593;exitY=0.007;exitDx=0;exitDy=0;exitPerimeter=0;fontStyle=2" target="uc1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-81.05000000000018" y="411.0500000000002" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge2" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;entryX=0;entryY=1;entryDx=0;entryDy=0;exitX=0.769;exitY=0.076;exitDx=0;exitDy=0;exitPerimeter=0;fontStyle=2" target="uc2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-54.649999999999636" y="421.39999999999964" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge3" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;exitX=0.896;exitY=0.198;exitDx=0;exitDy=0;exitPerimeter=0;fontStyle=2" target="uc3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-35.59999999999991" y="439.7000000000003" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge4" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;exitX=0.969;exitY=0.341;exitDx=0;exitDy=0;exitPerimeter=0;fontStyle=2" target="uc4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-24.65000000000009" y="461.1500000000003" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge5" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;exitX=1;exitY=0.465;exitDx=0;exitDy=0;exitPerimeter=0;fontStyle=2" target="uc5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-20" y="479.7500000000002" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge6" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;exitX=0.993;exitY=0.597;exitDx=0;exitDy=0;exitPerimeter=0;fontStyle=2" target="uc6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-21.050000000000182" y="499.5500000000002" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge7" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;entryX=0;entryY=0;entryDx=0;entryDy=0;exitX=0.945;exitY=0.733;exitDx=0;exitDy=0;exitPerimeter=0;fontStyle=2" target="uc7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-28.250000000000227" y="519.95" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge8" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;entryX=0;entryY=0;entryDx=0;entryDy=0;exitX=0.865;exitY=0.837;exitDx=0;exitDy=0;exitPerimeter=0;fontStyle=2" target="uc8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-40.25" y="535.55" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge9" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;entryX=0;entryY=0;entryDx=0;entryDy=0;exitX=0.763;exitY=0.925;exitDx=0;exitDy=0;exitPerimeter=0;fontStyle=2" target="uc9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-55.549999999999955" y="548.7500000000002" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge10" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;entryX=0;entryY=0;entryDx=0;entryDy=0;exitX=0.634;exitY=0.983;exitDx=0;exitDy=0;exitPerimeter=0;fontStyle=2" target="uc10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-74.89999999999986" y="557.45" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge11" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;entryX=0;entryY=0;entryDx=0;entryDy=0;exitX=0.443;exitY=0.993;exitDx=0;exitDy=0;exitPerimeter=0;fontStyle=2" target="uc11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-103.55000000000018" y="558.9499999999998" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ext1" edge="1" parent="1" source="uc12" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=2;fontStyle=2" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext1_label" connectable="0" parent="ext1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=GOST Type B;fontSize=12;fontStyle=2" value="&quot;расширяет&quot;" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="1" as="geometry">
+            <mxPoint x="10" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ext2" edge="1" parent="1" source="uc13" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=2;fontStyle=2" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext2_label" connectable="0" parent="ext2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=GOST Type B;fontSize=12;fontStyle=2" value="&quot;расширяет&quot;" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="1" as="geometry">
+            <mxPoint x="10" y="5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ext3" edge="1" parent="1" source="uc14" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=2;entryX=0.961;entryY=0.7;entryDx=0;entryDy=0;entryPerimeter=0;fontStyle=2" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext3_label" connectable="0" parent="ext3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=GOST Type B;fontSize=12;fontStyle=2" value="&quot;расширяет&quot;" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="1" as="geometry">
+            <mxPoint x="27" y="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ext4" edge="1" parent="1" source="uc15" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=2;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontStyle=2" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext4_label" connectable="0" parent="ext4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=GOST Type B;fontSize=12;fontStyle=2" value="&quot;расширяет&quot;" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="1" as="geometry">
+            <mxPoint x="48" y="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ext5" edge="1" parent="1" source="uc12" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=2;fontStyle=2" target="uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext5_label" connectable="0" parent="ext5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=GOST Type B;fontSize=12;fontStyle=2" value="&quot;расширяет&quot;" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="1" as="geometry">
+            <mxPoint x="10" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ext6" edge="1" parent="1" source="uc13" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=2;fontStyle=2" target="uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext6_label" connectable="0" parent="ext6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=GOST Type B;fontSize=12;fontStyle=2" value="&quot;расширяет&quot;" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="1" as="geometry">
+            <mxPoint x="10" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ext7" edge="1" parent="1" source="uc14" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=2;entryX=0.954;entryY=0.307;entryDx=0;entryDy=0;entryPerimeter=0;fontStyle=2" target="uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext7_label" connectable="0" parent="ext7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=GOST Type B;fontSize=12;fontStyle=2" value="&quot;расширяет&quot;" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="1" as="geometry">
+            <mxPoint x="26" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ext8" edge="1" parent="1" source="uc15" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=2;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontStyle=2" target="uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext8_label" connectable="0" parent="ext8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=GOST Type B;fontSize=12;fontStyle=2" value="&quot;расширяет&quot;" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="1" as="geometry">
+            <mxPoint x="48" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ext9" edge="1" parent="1" source="uc16" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=2;fontStyle=2" target="uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext9_label" connectable="0" parent="ext9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=GOST Type B;fontSize=12;fontStyle=2" value="&quot;расширяет&quot;" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="1" as="geometry">
+            <mxPoint x="19" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ext10" edge="1" parent="1" source="uc17" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=2;fontStyle=2" target="uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext10_label" connectable="0" parent="ext10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=GOST Type B;fontSize=12;fontStyle=2" value="&quot;расширяет&quot;" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="1" as="geometry">
+            <mxPoint x="21" y="3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc1" edge="1" parent="1" source="uc4" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=2;fontStyle=2" target="uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc1_label" connectable="0" parent="inc1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=GOST Type B;fontSize=12;fontStyle=2" value="&quot;включает&quot;" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="1" as="geometry">
+            <mxPoint x="-1" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ext11" edge="1" parent="1" source="uc18" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=2;fontStyle=2" target="uc9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext11_label" connectable="0" parent="ext11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=GOST Type B;fontSize=12;fontStyle=2" value="&quot;расширяет&quot;" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="1" as="geometry">
+            <mxPoint x="10" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ext12" edge="1" parent="1" source="uc19" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=2;fontStyle=2" target="uc9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext12_label" connectable="0" parent="ext12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=GOST Type B;fontSize=12;fontStyle=2" value="&quot;расширяет&quot;" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="1" as="geometry">
+            <mxPoint x="10" y="3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

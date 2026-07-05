@@ -1,0 +1,151 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="Y3OQHtDxrUoHPFaxG0y9">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Lq-t6BG_Wbx1MDdMNifl-1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="b1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="109" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Lq-t6BG_Wbx1MDdMNifl-2" edge="1" parent="1" source="b1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="c1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Проверка аутентификации&lt;br&gt;пользователя" vertex="1">
+          <mxGeometry height="60" width="220" x="290" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="Lq-t6BG_Wbx1MDdMNifl-3" edge="1" parent="1" source="c1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="b3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="229" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Lq-t6BG_Wbx1MDdMNifl-4" connectable="0" parent="Lq-t6BG_Wbx1MDdMNifl-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.6255" y="2" as="geometry">
+            <mxPoint x="12" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Lq-t6BG_Wbx1MDdMNifl-5" edge="1" parent="1" source="c1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="b2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Lq-t6BG_Wbx1MDdMNifl-6" connectable="0" parent="Lq-t6BG_Wbx1MDdMNifl-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.6718" as="geometry">
+            <mxPoint x="-9" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c1" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Пользователь&lt;br&gt;подтвердил личность?" vertex="1">
+          <mxGeometry height="80" width="220" x="290" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="Lq-t6BG_Wbx1MDdMNifl-16" edge="1" parent="1" source="b2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="1020" />
+            </Array>
+            <mxPoint x="400" y="1020" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b2" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Возврат ошибки&lt;br&gt;&quot;Пользователь не&lt;br&gt;подтвердил личность&quot;" vertex="1">
+          <mxGeometry height="60" width="200" x="460" y="318" as="geometry" />
+        </mxCell>
+        <mxCell id="Lq-t6BG_Wbx1MDdMNifl-7" edge="1" parent="1" source="b3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;" target="b4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Получение идентификатора из&lt;br&gt;облачного хранилища" vertex="1">
+          <mxGeometry height="60" width="220" x="119" y="318" as="geometry" />
+        </mxCell>
+        <mxCell id="Lq-t6BG_Wbx1MDdMNifl-8" edge="1" parent="1" source="b4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="b5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b4" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Извлечение данных из&lt;br&gt;локальной базы данных" vertex="1">
+          <mxGeometry height="60" width="220" x="119" y="418" as="geometry" />
+        </mxCell>
+        <mxCell id="Lq-t6BG_Wbx1MDdMNifl-9" edge="1" parent="1" source="b5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="b6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b5" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Получение данных из&lt;br&gt;облачного хранилища" vertex="1">
+          <mxGeometry height="60" width="220" x="119" y="518" as="geometry" />
+        </mxCell>
+        <mxCell id="Lq-t6BG_Wbx1MDdMNifl-10" edge="1" parent="1" source="b6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b6" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Сравнение временных&lt;br&gt;меток последнего обновления&lt;br&gt;записи" vertex="1">
+          <mxGeometry height="70" width="220" x="119" y="618" as="geometry" />
+        </mxCell>
+        <mxCell id="Lq-t6BG_Wbx1MDdMNifl-11" edge="1" parent="1" source="c2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="b7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="49" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7rFu2tt3G5Omnrg8A31U-4" connectable="0" parent="Lq-t6BG_Wbx1MDdMNifl-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Да" vertex="1">
+          <mxGeometry relative="1" x="-0.6779" y="1" as="geometry">
+            <mxPoint x="10" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Lq-t6BG_Wbx1MDdMNifl-12" edge="1" parent="1" source="c2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="b8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="405" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7rFu2tt3G5Omnrg8A31U-5" connectable="0" parent="Lq-t6BG_Wbx1MDdMNifl-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Нет" vertex="1">
+          <mxGeometry relative="1" x="-0.7104" y="1" as="geometry">
+            <mxPoint x="-5" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c2" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Локальная&lt;br&gt;запись новее?" vertex="1">
+          <mxGeometry height="80" width="220" x="119" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="Lq-t6BG_Wbx1MDdMNifl-13" edge="1" parent="1" source="b7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="b9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="49" y="910" />
+              <mxPoint x="229" y="910" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b7" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Загрузка записи из&lt;br&gt;локальной базы данных&lt;br&gt;в облачное хранилище" vertex="1">
+          <mxGeometry height="70" width="220" x="-61" y="807" as="geometry" />
+        </mxCell>
+        <mxCell id="Lq-t6BG_Wbx1MDdMNifl-14" edge="1" parent="1" source="b8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="405" y="910" />
+              <mxPoint x="229" y="910" />
+            </Array>
+            <mxPoint x="229" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b8" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Загрузка записи&lt;br&gt;из облачного хранилища в&lt;br&gt;локальную базу данных" vertex="1">
+          <mxGeometry height="70" width="220" x="295" y="807" as="geometry" />
+        </mxCell>
+        <mxCell id="Lq-t6BG_Wbx1MDdMNifl-15" edge="1" parent="1" source="b9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="229" y="1020" />
+              <mxPoint x="400" y="1020" />
+            </Array>
+            <mxPoint x="400" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b9" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Обновление&lt;br&gt;статуса синхронизации" vertex="1">
+          <mxGeometry height="60" width="220" x="119" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="7rFu2tt3G5Omnrg8A31U-1" parent="1" style="strokeWidth=1.1810999999999998;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" value="Синхронизация данных" vertex="1">
+          <mxGeometry height="60" width="129" x="335.5" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="7rFu2tt3G5Omnrg8A31U-3" parent="1" style="strokeWidth=1.1810999999999998;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" value="Возврат" vertex="1">
+          <mxGeometry height="60" width="129" x="335.5" y="1040" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

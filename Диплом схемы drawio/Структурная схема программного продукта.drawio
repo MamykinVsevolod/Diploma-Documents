@@ -1,0 +1,61 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 YaBrowser/25.8.0.0 Safari/537.36" version="29.2.7">
+  <diagram name="Страница-1" id="HHSGomcAbnk3WkbHm_pr">
+    <mxGraphModel grid="0" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="BwKIlTecmEcNZYINj4Z--5" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="120" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="xEsQFH4ADNVgZlq7ktYl-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Мобильное приложение для учета физических нагрузок" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xEsQFH4ADNVgZlq7ktYl-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Подсистема взаимодействия с данными" vertex="1">
+          <mxGeometry height="60" width="120" x="170" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="xEsQFH4ADNVgZlq7ktYl-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Подсистема бизнес-логики" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="xEsQFH4ADNVgZlq7ktYl-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Подсистема пользовательского интерфейса" vertex="1">
+          <mxGeometry height="60" width="120" x="540" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="xEsQFH4ADNVgZlq7ktYl-5" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="Локальная база данных" vertex="1">
+          <mxGeometry height="80" width="70" x="140" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="xEsQFH4ADNVgZlq7ktYl-6" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="Облачное хранилище" vertex="1">
+          <mxGeometry height="80" width="70" x="250" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="xEsQFH4ADNVgZlq7ktYl-7" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="xEsQFH4ADNVgZlq7ktYl-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="180" y="350" as="sourcePoint" />
+            <mxPoint x="230" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xEsQFH4ADNVgZlq7ktYl-8" edge="1" parent="1" source="xEsQFH4ADNVgZlq7ktYl-2" style="endArrow=none;html=1;rounded=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="230" y="300" as="sourcePoint" />
+            <mxPoint x="280" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xEsQFH4ADNVgZlq7ktYl-9" edge="1" parent="1" source="xEsQFH4ADNVgZlq7ktYl-2" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="xEsQFH4ADNVgZlq7ktYl-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="240" y="170" as="sourcePoint" />
+            <mxPoint x="290" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xEsQFH4ADNVgZlq7ktYl-10" edge="1" parent="1" source="xEsQFH4ADNVgZlq7ktYl-3" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="xEsQFH4ADNVgZlq7ktYl-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="320" y="270" as="sourcePoint" />
+            <mxPoint x="474" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xEsQFH4ADNVgZlq7ktYl-11" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="604" y="240" as="sourcePoint" />
+            <mxPoint x="450" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
